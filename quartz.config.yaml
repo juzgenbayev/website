@@ -41,6 +41,14 @@ configuration:
         tertiary: "#84a59d"
         highlight: rgba(143, 159, 169, 0.15)
         textHighlight: "#b3aa0288"
+  links:
+    markdownLinkResolution: shortest
+    # Opens external links in a new tab site-wide, so content does not need
+    # hand-written <a target="_blank"> (which breaks TOC entries in headings).
+    openLinksInNewTab: true
+  contentIndex:
+    enableSiteMap: true
+    enableRSS: true
 
 plugins:
   # --- transformers (v4: config.plugins.transformers) ---
@@ -57,8 +65,6 @@ plugins:
         - aliases
       excludedProperties: []
       hidePropertiesView: true
-      delimiters: ---
-      language: yaml
     order: 5
 
   - source: "@quartz-community/created-modified-date"
@@ -100,15 +106,6 @@ plugins:
       priority: 28
       display: desktop-only
 
-  - source: "@quartz-community/crawl-links"
-    enabled: true
-    options:
-      markdownLinkResolution: shortest
-      # Opens external links in a new tab site-wide, so content does not need
-      # hand-written <a target="_blank"> (which breaks TOC entries in headings).
-      openLinksInNewTab: true
-    order: 60
-
   - source: "@quartz-community/description"
     enabled: true
     order: 70
@@ -119,27 +116,14 @@ plugins:
       renderEngine: katex
     order: 80
 
-  - source: "@quartz-community/quartz-fonts"
-    enabled: true
-
   - source: "@quartz-community/unlisted-pages"
     enabled: true
     options: {}
     order: 45
 
-  # --- filters (v4: config.plugins.filters) ---
-  - source: "@quartz-community/remove-draft"
-    enabled: true
-
   # --- emitters (v4: config.plugins.emitters) ---
   - source: "@quartz-community/alias-redirects"
     enabled: true
-
-  - source: "@quartz-community/content-index"
-    enabled: true
-    options:
-      enableSiteMap: true
-      enableRSS: true
 
   - source: "@quartz-community/favicon"
     enabled: true
@@ -278,9 +262,6 @@ plugins:
   - source: "@quartz-community/citations"
     enabled: false
     order: 85
-  - source: "@quartz-community/hard-line-breaks"
-    enabled: false
-    order: 90
   - source: "@quartz-community/ox-hugo"
     enabled: false
     order: 91
