@@ -10,7 +10,7 @@ title: "Publications and Working Papers"
 
 📄 **Juzgenbayev, A.** (2025). [Framing the Judiciary: Effects of Partisan, Procedural, and Populist Frames on Apex Court Perceptions in Czechia](pages/Framing%20the%20Judiciary%20-%20Effects%20of%20Partisan,%20Procedural,%20and%20Populist%20Frames%20on%20Apex%20Court%20Perceptions%20in%20Czechia.md). _Journal of Law and Courts_, 13(1), 97–121.
 
-📖 Trochev, A., & **Juzgenbayev, A.** (2023). [Instrumentalization of Constitutional Law in Central Asia](pages/Instrumentalization%20of%20Constitutional%20Law%20in%20Central%20Asia.md). In R. M. Howard, K. A. Randazzo, & R. A. Reid (Eds.), _Research Handbook on Law and Political Systems_, Elgar Press. [Preprint](https://docs.google.com/viewer?url=https://github.com/juzgenbayev/quartz/raw/hugo/content/files/instrumentalization_paper.pdf)
+📖 Trochev, A., & **Juzgenbayev, A.** (2023). [Instrumentalization of Constitutional Law in Central Asia](pages/Instrumentalization%20of%20Constitutional%20Law%20in%20Central%20Asia.md). In R. M. Howard, K. A. Randazzo, & R. A. Reid (Eds.), _Research Handbook on Law and Political Systems_, Elgar Press. [Preprint](files/trochev-juzgenbayev-2023-instrumentalization-preprint.pdf)
 
 ## Working Papers
 
