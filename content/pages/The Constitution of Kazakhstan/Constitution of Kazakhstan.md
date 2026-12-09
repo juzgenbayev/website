@@ -5,15 +5,25 @@
 # Section 2
 
 ![[Article 13]]
+
 ![[Article 14]]
+
 ![[Article 17]]
+
 ![[Article 20]]
+
 ![[Article 23]]
+
 ![[Article 24]]
+
 ![[Article 27]]
+
 ![[Article 28]]
+
 ![[Article 32]]
+
 ![[Article 33]]
+
 ![[Article 39]]
 # Section 3 
 * ![[Article 40]]
