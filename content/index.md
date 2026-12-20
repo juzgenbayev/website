@@ -21,7 +21,7 @@ Hello 👋 Welcome to my page! I am a J.D./Ph.D. Candidate at the Northwestern U
 
 
 
-![Fieldwork photo: Constitutional Tribunal of the Supreme Court of the Kyrgyz Republic (2019)](https://i.imgur.com/GcnmnQF.jpg)
+![Fieldwork photo: Constitutional Tribunal of the Supreme Court of the Kyrgyz Republic (2019)](files/fieldwork-kyrgyz-constitutional-tribunal-2019.jpg)
 
 *Fieldwork photo: Constitutional Tribunal of the Supreme Court of the Kyrgyz Republic (2019)*
 

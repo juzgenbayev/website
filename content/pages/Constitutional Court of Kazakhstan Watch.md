@@ -17,7 +17,7 @@ Here, I attempt to provide briefs from the decisions of the Constitutional Court
 
 
 
-![Dalle Image](https://i.imgur.com/NsI2lBr.png)
+![Dalle Image](files/dalle_image.png)
 
 
 † a noteworthy case

@@ -1,15 +1,13 @@
 ---
 tags:
   - criminal-procedure
-aliases:
-  - Kunakbayev, 27/12/2024
 ---
 ## Facts of the case
 
 Petitioner Kunakbayev was placed in a disciplinary cell as a result of violations of the prison regulations. He was denied an opportunity to contact a lawyer. He filed suit alleging unlawful state action; administrative trial court dismissed the suit, and the appellate court affirmed. Petitioner then filed this suit seeking to find the provisions limiting his ability to contact a lawyer unconstitutional. 
 ## Question
 
-Do the provisions of the Penitentiary Code that limit an ability of a prisoner—placed in a disciplinary cell—to make telephone calls absent exigent personal and familial circumstances and that sets a frequency limit on those calls violate the prisoner's rights to receive legal ([[Article 13]]) and medical assistance ([[Article 29]])?
+Do the provisions of the Penitentiary Code that limit an ability of a prisoner—placed in a disciplinary cell—to make telephone calls absent exigent personal and familial circumstances and that sets a frequency limit on those calls violate the prisoner's rights to receive legal ([[Article 13]]) and medical assistance (Article 29)?
 
 ## Holding
 
