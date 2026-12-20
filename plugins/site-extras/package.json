@@ -1,0 +1,43 @@
+{
+  "name": "site-extras",
+  "version": "1.0.0",
+  "private": true,
+  "description": "alisher.site: redirects for pre-Quartz-5 URLs, and an analytics opt-out for the owner's browsers.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "quartz": {
+    "name": "site-extras",
+    "displayName": "Site extras",
+    "category": "emitter",
+    "quartzVersion": ">=5.5.0",
+    "dependencies": [],
+    "defaultOrder": 50,
+    "defaultEnabled": true,
+    "defaultOptions": {
+      "redirects": {},
+      "analyticsOptOut": true
+    },
+    "configSchema": {
+      "type": "object",
+      "properties": {
+        "redirects": {
+          "type": "object",
+          "description": "Old address -> current page slug. For old URLs that frontmatter aliases can't serve (aliases are lowercased; GitHub Pages paths are case-sensitive)."
+        },
+        "analyticsOptOut": {
+          "type": "boolean",
+          "description": "Open any page with ?notrack to stop Google Analytics in that browser; ?track undoes it."
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "types": "./dist/index.d.ts"
+}

@@ -125,6 +125,37 @@ plugins:
   - source: "@quartz-community/alias-redirects"
     enabled: true
 
+  # Local plugin (plugins/site-extras). redirects: old URLs (from the Wayback Machine and GA) that
+  # frontmatter aliases can't serve (aliases are lowercased; GitHub Pages paths are
+  # case-sensitive). Old address -> current page; a missing page is skipped with a warning.
+  # analyticsOptOut: open any page with ?notrack to stop Google Analytics in that browser
+  # (?track turns it back on).
+  - source: ./plugins/site-extras
+    enabled: true
+    options:
+      analyticsOptOut: true
+      redirects:
+        # Quartz 3 (Hugo) site: pages under pages/subpages/
+        "pages/subpages/Instrumentalization-of-Constitutional-Law-in-Central-Asia": pages/instrumentalization-of-constitutional-law-in-central-asia
+        "pages/subpages/Constitutional-Tribunal-in-Kyrgyzstan-Decides-Against-the-Former-President-Clearing-the-Way-for-His-Prosecution-Nov-2019": pages/constitutional-tribunal-in-kyrgyzstan-decides-against-the-former-president,-clearing-the-way-for-his-prosecution,-nov-2019
+        "pages/subpages/Ex-President-Arrested-in-Kyrgyzstan-Constitutional-Tribunal-in-Central-Asia-in-the-Center-of-High-Politics-Aug-2019": pages/ex-president-arrested-in-kyrgyzstan---constitutional-tribunal-in-central-asia-in-the-center-of-high-politics,-aug-2019
+        # Quartz 3 (Hugo) site: pages directly under pages/, commas dropped from the address
+        "pages/Constitutional-Tribunal-in-Kyrgyzstan-Decides-Against-the-Former-President-Clearing-the-Way-for-His-Prosecution-Nov-2019": pages/constitutional-tribunal-in-kyrgyzstan-decides-against-the-former-president,-clearing-the-way-for-his-prosecution,-nov-2019
+        "pages/Ex-President-Arrested-in-Kyrgyzstan-Constitutional-Tribunal-in-Central-Asia-in-the-Center-of-High-Politics-Aug-2019": pages/ex-president-arrested-in-kyrgyzstan---constitutional-tribunal-in-central-asia-in-the-center-of-high-politics,-aug-2019
+        "pages/Argumbaev-6-March-2023-On-Subparagraph-6-Paragraph-3-Article-16-of-the-Law-on-Civil-Service": pages/case-briefs/argumbaev,-6-march-2023,-on-subparagraph-6,-paragraph-3,-article-16-of-the-law-on-civil-service
+        "pages/Dosmagambetov-22-February-2023-On-Paragraphs-1-and-2-Article-610-of-Tax-Code": pages/case-briefs/dosmagambetov,-22-february,-2023,-on-paragraphs-1-and-2,-article-610-of-tax-code
+        "pages/Majilis-10-January-2023-On-the-Interpretation-of-Paragraph-4-Article-62-of-the-Constitution": pages/case-briefs/majilis,-10-january,-2023,-on-the-interpretation-of-paragraph-4,-article-62-of-the-constitution
+        # Quartz 4 site: case briefs before they moved into pages/Case Briefs/
+        "pages/Argumbaev,-6-March,-2023,-On-Subparagraph-6,-Paragraph-3,-Article-16-of-the-Law-on-Civil-Service": pages/case-briefs/argumbaev,-6-march-2023,-on-subparagraph-6,-paragraph-3,-article-16-of-the-law-on-civil-service
+        "pages/Dosmagambetov,-22-February,-2023,-On-Paragraphs-1-and-2,-Article-610-of-Tax-Code": pages/case-briefs/dosmagambetov,-22-february,-2023,-on-paragraphs-1-and-2,-article-610-of-tax-code
+        "pages/Majilis,-10-January,-2023,-On-the-Interpretation-of-Paragraph-4,-Article-62-of-the-Constitution": pages/case-briefs/majilis,-10-january,-2023,-on-the-interpretation-of-paragraph-4,-article-62-of-the-constitution
+        # Quartz 4 site: folder pages, and pages that lived at the site root
+        "pages/Case-Briefs": pages/case-briefs
+        "pages/The-Constitution-of-Kazakhstan": pages/the-constitution-of-kazakhstan/constitution-of-kazakhstan
+        "Teaching": pages/teaching
+        "🌐-Fall-2024,-Introduction-to-Comparative-Politics": pages/teaching/🌐-fall-2024,-introduction-to-comparative-politics
+        "cv-updated-nov-2021": pages/biography-and-cv
+
   - source: "@quartz-community/favicon"
     enabled: true
 

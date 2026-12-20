@@ -12,3 +12,8 @@ replit.nix
 .quartz/
 quartz/cli/tui/dist/
 .turbo/
+
+# Only pins the local plugin in plugins/site-extras, by this machine's absolute path, which
+# breaks `quartz plugin install` on any other machine (CI included). Without it, the
+# plugin is linked from quartz.config.yaml. Commit it if you add a Git or npm plugin.
+quartz.lock.json

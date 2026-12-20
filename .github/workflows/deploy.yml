@@ -33,8 +33,8 @@ jobs:
             ${{ runner.os }}-node-
       - name: Install Dependencies
         run: npm ci
-      # Plugins are npm dependencies (installed by `npm ci` above); this step
-      # regenerates the .quartz/plugins type index and is a no-op otherwise.
+      # Plugins are npm dependencies (installed by `npm ci` above), plus the local
+      # plugin in plugins/site-extras, which this step links into .quartz/plugins.
       - name: Install Quartz plugins
         run: npx quartz plugin install
       - name: Build Quartz
